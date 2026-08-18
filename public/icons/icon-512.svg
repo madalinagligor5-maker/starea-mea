@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Paleta Starea Mea: Cerneală + Amurg + Nisip Umed + Ceață -->
+    <radialGradient id="g1" cx="30%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#2B2438"/>
+      <stop offset="60%" stop-color="#6B5B95" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E7E1D6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="70%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#6B5B95"/>
+      <stop offset="50%" stop-color="#B8B2C7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#E7E1D6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#D4A24C" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E7E1D6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundal Nisip Umed -->
+  <rect width="512" height="512" fill="#E7E1D6"/>
+
+  <!-- Blob-uri difuze (atmosfera) -->
+  <circle cx="150" cy="150" r="200" fill="url(#g1)"/>
+  <circle cx="360" cy="360" r="180" fill="url(#g2)"/>
+  <circle cx="256" cy="256" r="120" fill="url(#g3)"/>
+
+  <!-- Semnătura: două curbe care sugerează respirație -->
+  <!-- Ceață (Ceață #B8B2C7) — linie centrală -->
+  <path d="M 80 256 C 140 180, 220 330, 256 256 C 292 180, 372 330, 432 256"
+        fill="none"
+        stroke="#B8B2C7"
+        stroke-width="28"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Amurg — linie superioară -->
+  <path d="M 110 220 C 160 160, 220 280, 256 220 C 292 160, 352 280, 402 220"
+        fill="none"
+        stroke="#6B5B95"
+        stroke-width="12"
+        stroke-linecap="round"
+        opacity="0.9"/>
+
+  <!-- Cerneală — linie de sub -->
+  <path d="M 110 292 C 160 232, 220 352, 256 292 C 292 232, 352 352, 402 292"
+        fill="none"
+        stroke="#2B2438"
+        stroke-width="12"
+        stroke-linecap="round"
+        opacity="0.7"/>
+
+  <!-- Picătură centrală (Miere) — punct de calm -->
+  <circle cx="256" cy="256" r="14" fill="#D4A24C" opacity="0.85"/>
+</svg>
